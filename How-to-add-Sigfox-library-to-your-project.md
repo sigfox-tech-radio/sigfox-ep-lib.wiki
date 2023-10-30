@@ -158,7 +158,7 @@ cmake -DUSE_SIGFOX_EP_FLAGS_H=OFF \
       -DUL_PAYLOAD_SIZE=OFF \
       -DMESSAGE_COUNTER_ROLLOVER=OFF \
       -DERROR_STACK=12 ..
-make sigfox-ep-lib
+make sigfox_ep_lib
 ```
 
 The archive will be generated in the `build/lib` folder.

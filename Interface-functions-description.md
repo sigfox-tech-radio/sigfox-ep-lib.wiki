@@ -40,7 +40,7 @@ This low level API defines the **MCU related functions** needed by the Sigfox en
 | `MCU_API_get_nvm()`<br>Read the library non-volatile data. |  |
 | `MCU_API_set_nvm()`<br>Write the library non-volatile data. |  |
 | `MCU_API_get_voltage_temperature()`<br>Perform idle voltage, TX voltage and temperature measurements. | `CONTROL_KEEP_ALIVE_MESSAGE` or `BIDIRECTIONAL` |
-| `MCU_API_print_dl_payload()`<br>This function is used during downlink test modes to print a received downlink payload. | `CERTIFICATION` and `BIDIRECTIONAL` |
+| `MCU_API_print_dl_payload()`<br>This function is used during downlink test modes to print a received downlink payload. It is only called by the [RF & Protocol addon](https://github.com/sigfox-tech-radio/sigfox-ep-addon-rfp) | `CERTIFICATION` and `BIDIRECTIONAL` |
 | `MCU_API_get_initial_pac()`<br>Returns the Sigfox end-point PAC code. | `VERBOSE` |
 | `MCU_API_get_latency()`<br>When latency compensation feature is enabled, this function returns the MCU operations latency. | `TIMER_REQUIRED` and `LATENCY_COMPENSATION` and `BIDIRECTIONAL` |
 | `MCU_API_get_version()`<br>Returns the MCU driver version. | `VERBOSE` |
@@ -69,8 +69,8 @@ This low level API defines the **radio related functions** needed by the Sigfox 
 | `RF_API_get_dl_phy_content_and_rssi()`<br>Read the last downlink PHY content and RSSI received by the radio. | `BIDIRECTIONAL` |
 | `RF_API_carrier_sense()`<br>Perform a carrier sense operation (LBT). | `REGULATORY` and `SPECTRUM_ACCESS_LBT` |
 | `RF_API_get_latency()`<br>When latency compensation feature is enabled, this function returns the RF operations latency. | `TIMER_REQUIRED` and `LATENCY_COMPENSATION` |
-| `RF_API_start_continuous_wave()`<br>Start continuous wave. This function is only called by the Type Approval addon. | `CERTIFICATION` |
-| `RF_API_stop_continuous_wave()`<br>Stop continuous wave. This function is only called by the Type Approval addon. | `CERTIFICATION` |
+| `RF_API_start_continuous_wave()`<br>Start continuous wave. This function is only called by the [Type Approval addon](https://github.com/sigfox-tech-radio/sigfox-ep-addon-ta). | `CERTIFICATION` |
+| `RF_API_stop_continuous_wave()`<br>Stop continuous wave. This function is only called by the [Type Approval addon](https://github.com/sigfox-tech-radio/sigfox-ep-addon-ta). | `CERTIFICATION` |
 | `RF_API_get_version()`<br>Returns the RF driver version. | `VERBOSE` |
 | `RF_API_error()`<br>This function is called by the core library as soon as an error occurs during the processing. It should put all the RF driver in a sane state, in order to be able to start new operations after the error. | `VERBOSE` |
 | `RF_API_stack_error()`<br>This macro stacks an RF API error in the stack (if enabled). | `ERROR_CODES` |

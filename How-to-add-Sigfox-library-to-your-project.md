@@ -2,7 +2,7 @@
 
 The best way to embed the Sigfox End-Point library into your project is to use a [Git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules). The library will be seen as a sub-repository with independant history. It will be much easier to **upgrade the library** or to **switch between versions** when necessary, by using the common `git pull` and `git checkout` commands within the `sigfox-ep-lib` folder.
 
-In order to keep the repository clean, it is recommended to **select the compilation flags in your project settings**, without modifying the `sigfox_ep_flags.h` file (which is only included if the `USE_SIGFOX_EP_FLAGS_H` flag is defined). This way, you can change the compilation flags when you want, in order to add features or save code memory. The source code will be set up automatically according to your flag selection, without any action or diff in the submodule folder.
+In order to keep the repository clean, it is recommended to **select the compilation flags in your project settings**, without modifying the `sigfox_ep_flags.h` file (which is only included if the `USE_SIGFOX_EP_FLAGS_H` flag is defined). This way, you can change the compilation flags when you want, in order to add features or save code memory. The source code will be **set up automatically according to your flags selection**, without any action or diff in the submodule folder. You will also need to **exclude** the `src/manuf` folder from build (where the manufacturer templates are defined) and implement the functions in another location of your project, so that the repository is kept clean.
 
 To add the Sigfox library submodule, go to your project location and run the following commands:
 
@@ -39,13 +39,21 @@ git checkout <tag>
 
 ## Raw source code
 
-You can [download any release](https://github.com/sigfox-tech-radio/sigfox-ep-lib/releases) of the Sigfox End-Point library and copy all files into your project. Then you can either define the `USE_SIGFOX_EP_FLAGS_H` flag and select your compilation flags in the `sigfox_ep_flags.h` file, or define them in your project settings.
+You can [download](https://github.com/sigfox-tech-radio/sigfox-ep-lib/releases) or clone any release of the Sigfox End-Point library and copy all files into your project. Then you can either define the `USE_SIGFOX_EP_FLAGS_H` flag and select your compilation flags in the `sigfox_ep_flags.h` file, or define them in your project settings.
+
+```bash
+git clone https://github.com/sigfox-tech-radio/sigfox-ep-lib.git
+```
 
 ## Precompiled source code
 
-You can [download any release](https://github.com/sigfox-tech-radio/sigfox-ep-lib/releases) of the Sigfox End-Point library and copy all files into your project. If you do not plan to change your compilation flags in the future, you can perform a **precompilation step** before copying the file in your project. The precompilation will **remove all preprocessor directives** according to your flags selection, in order to produce a more **readable code**. Then you can copy the new files into your project.
+You can [download](https://github.com/sigfox-tech-radio/sigfox-ep-lib/releases) or clone any release of the Sigfox End-Point library and copy all files into your project. If you do not plan to change your compilation flags in the future, you can perform a **precompilation step** before copying the file in your project. The precompilation will **remove all preprocessor directives** according to your flags selection, in order to produce a more **readable code**. Then you can copy the new files into your project.
 
-To use this method, you have to install `cmake` and `unifdef` tools, then go to the `sigfox-ep-lib` folder you have downloaded and run the following commands:
+```bash
+git clone https://github.com/sigfox-tech-radio/sigfox-ep-lib.git
+```
+
+To perform the precompilation, you have to install `cmake` and `unifdef` tools, then go to the `sigfox-ep-lib` folder and run the following commands:
 
 ```bash
 mkdir build
@@ -98,9 +106,13 @@ The new files will be generated in the `build/precompil` folder.
 
 ## Static library
 
-You can also [download any release](https://github.com/sigfox-tech-radio/sigfox-ep-lib/releases) of the Sigfox End-Point library and build a static library.
+You can also [download](https://github.com/sigfox-tech-radio/sigfox-ep-lib/releases) or clone any release of the Sigfox End-Point library and build a **static library**.
 
-To use this method, you have to install `cmake`, then go to the `sigfox-ep-lib` folder you have downloaded and run the following commands:
+```bash
+git clone https://github.com/sigfox-tech-radio/sigfox-ep-lib.git
+```
+
+To build a static library, you have to install `cmake`, then go to the `sigfox-ep-lib` folder and run the following commands:
 
 ```bash
 mkdir build

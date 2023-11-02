@@ -12,7 +12,7 @@ cd lib/
 git submodule add https://github.com/sigfox-tech-radio/sigfox-ep-lib.git
 ```
 
-This will clone the Sigfox End-Point library repository. If your project is already tracked by Git, you can commit the change with the following commands:
+This will clone the Sigfox End-Point library repository. At project level, you can commit the submodule creation with the following commands:
 
 ```bash
 git commit --message "Add Sigfox End Point library submodule."
@@ -53,11 +53,12 @@ You can [download](https://github.com/sigfox-tech-radio/sigfox-ep-lib/releases) 
 git clone https://github.com/sigfox-tech-radio/sigfox-ep-lib.git
 ```
 
-To perform the precompilation, you have to install `cmake` and `unifdef` tools, then go to the `sigfox-ep-lib` folder and run the following commands:
+To perform the precompilation, you have to install `cmake` and `unifdef` tools, and run the following commands:
 
 ```bash
+cd sigfox-ep-lib/
 mkdir build
-cd build
+cd build/
 ```
 
 * Precompiling by reading the `sigfox_ep_flags.h` file:
@@ -112,11 +113,12 @@ You can also [download](https://github.com/sigfox-tech-radio/sigfox-ep-lib/relea
 git clone https://github.com/sigfox-tech-radio/sigfox-ep-lib.git
 ```
 
-To build a static library, you have to install `cmake`, then go to the `sigfox-ep-lib` folder and run the following commands:
+To build a static library, you have to install `cmake` tool and run the following commands:
 
 ```bash
+cd sigfox-ep-lib/
 mkdir build
-cd build
+cd build/
 ```
 
 * Building by reading the `sigfox_ep_flags.h` file:

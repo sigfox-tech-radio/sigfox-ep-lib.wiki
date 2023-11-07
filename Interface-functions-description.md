@@ -70,7 +70,6 @@ This low level API defines the **radio related functions** needed by the Sigfox 
 | `RF_API_carrier_sense()`<br>Perform a carrier sense operation (LBT). | `REGULATORY` and `SPECTRUM_ACCESS_LBT` |
 | `RF_API_get_latency()`<br>When latency compensation feature is enabled, this function returns the RF operations latency. | `TIMER_REQUIRED` and `LATENCY_COMPENSATION` |
 | `RF_API_start_continuous_wave()`<br>Start continuous wave. This function is only called by the [Type Approval addon](https://github.com/sigfox-tech-radio/sigfox-ep-addon-ta). | `CERTIFICATION` |
-| `RF_API_stop_continuous_wave()`<br>Stop continuous wave. This function is only called by the [Type Approval addon](https://github.com/sigfox-tech-radio/sigfox-ep-addon-ta). | `CERTIFICATION` |
 | `RF_API_get_version()`<br>Returns the RF driver version. | `VERBOSE` |
 | `RF_API_error()`<br>This function is called by the core library as soon as an error occurs during the processing. It should put all the RF driver in a sane state, in order to be able to start new operations after the error. | `VERBOSE` |
 | `RF_API_stack_error()`<br>This macro stacks an RF API error in the stack (if enabled). | `ERROR_CODES` |

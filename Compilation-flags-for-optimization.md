@@ -6,7 +6,7 @@ Below is the list of available flags.
 
 | **Flag name** | **Value** | **Description** |
 |:---:|:---:|:---:|
-| `RCx` | `undefined` / `defined` | Support the RCx radio configuration if defined. |
+| `RCx_ZONE` | `undefined` / `defined` | Support the RCx radio configuration if defined. |
 | `APPLICATION_MESSAGES` | `undefined` / `defined` | Support uplink application messages if defined. |
 | `CONTROL_KEEP_ALIVE_MESSAGE` | `undefined` / `defined` | Support uplink control keep alive message if defined. |
 | `BIDIRECTIONAL` | `undefined` / `defined` | Support bidirectional procedure (downlink) if defined. Only applicable to application messages. Otherwise all messages will be uplink only. |

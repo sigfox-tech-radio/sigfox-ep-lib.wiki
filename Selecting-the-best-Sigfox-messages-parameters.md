@@ -144,7 +144,7 @@ Let's take another example of a **low cost asset tracker** which has to update r
 | Message | Periodicity | Message parameters |
 |:---:|:---:|:---:|
 | **Periodic location update during mobility** | every 30 minutes | N=1 or N=3 / 600 bps |
-| **Storage** | 1 time a day | N=3 / 600 bps |
+| **Storage** | 1 time a day | N=1 or N=3 / 100 bps |
 
 In this way we can benefit from both bitrates, one more dedicated to energy saving, slight radio transmission improvement in mobility, and reactivity when the asset arrives in some specifically covered area; the second when the reactivity or position update is not key when asset is stored for long term, but we wants to have the best possible visibility on the asset position and/or monitoring.
 

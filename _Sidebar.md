@@ -16,7 +16,7 @@
   * [Raw source code](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/how-to-add-sigfox-library-to-your-project#raw-source-code)
   * [Precompiled source code](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/how-to-add-sigfox-library-to-your-project#precompiled-source-code)
   * [Static library](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/how-to-add-sigfox-library-to-your-project#static-library)
-* [Selecting the best Sigfox message parameters](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/selecting-the-best-sigfox-messages-parameters)
+* [Selecting the best Sigfox messages parameters](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/selecting-the-best-sigfox-messages-parameters)
   * [Number of frames per message (N=1, 2 or 3)](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/selecting-the-best-sigfox-messages-parameters#number-of-frames-per-message-n1-2-or-3)
   * [Message bit rate (100 / 600 bps)](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/selecting-the-best-sigfox-messages-parameters#message-bit-rate-100--600-bps)
   * [Use cases examples](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/selecting-the-best-sigfox-messages-parameters#use-cases-examples)

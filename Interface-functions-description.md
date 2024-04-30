@@ -48,7 +48,7 @@ This low level API defines the **MCU related functions** needed by the Sigfox en
 | `MCU_API_stack_error()`<br>This macro stacks an MCU API error in the stack (if enabled). | `ERROR_CODES` |
 | `MCU_API_check_status()`<br>This macro checks an MCU API status. In case of error, it stores the code in the stack (if enabled) and directly jumps to the `error` label. | `ERROR_CODES` |
 
-> **Note**
+> [!NOTE]
 > `TIMER_REQUIRED` is a secondary flag derived from the compilation flags. It is defined in the `sigfox_types.h` file.
 
 ## RF API
@@ -75,5 +75,5 @@ This low level API defines the **radio related functions** needed by the Sigfox 
 | `RF_API_stack_error()`<br>This macro stacks an RF API error in the stack (if enabled). | `ERROR_CODES` |
 | `RF_API_check_status()`<br>This macro checks an RF API status. In case of error, it stores the code in the stack (if enabled) and directly jumps to the `error` label. | `ERROR_CODES` |
 
-> **Note**
+> [!NOTE]
 > `TIMER_REQUIRED` and `SPECTRUM_ACCESS_LBT` are secondary flags derived from the compilation flags. They are defined in the `sigfox_types.h` file.

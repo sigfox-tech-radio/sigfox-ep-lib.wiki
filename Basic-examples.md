@@ -128,7 +128,7 @@ SIGFOX_EP_API_check_status(APP_ERROR_EP_LIBRARY);
 
 In this section, the `ASYNCHRONOUS` is enabled. All functions will **return directly** but you need to define at least the **process callback** (of type `SIGFOX_EP_API_process_cb_t`) which will be called by the core library when it has to be processed. Since this function can be called within an **interrupt context**, the best practice is to set a flag and process the library in the main routine, as shown below.
 
-> **Note**
+> [!TIP]
 > If you set the process callback to `NULL` when opening the library, it will operate in blocking mode.
 
 Optional callbacks for the uplink, downlink and full message sequences completion can be defined to notify the application that the current operation has been completed. You can also poll the message status to read the progress of the current transmission.

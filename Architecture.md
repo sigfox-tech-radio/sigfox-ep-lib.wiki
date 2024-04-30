@@ -13,7 +13,7 @@ The Sigfox End-Point Library has 3 mains layers:
 
 The source code is organized as follow.
 
-> **Note**
+> [!TIP]
 > Only the `inc` folder must be linked to your project (the `manuf` and `core` subpaths are already written in the include directives).
 
 <p align="center">

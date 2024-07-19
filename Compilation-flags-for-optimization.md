@@ -12,7 +12,7 @@ Below is the list of available flags.
 | `BIDIRECTIONAL` | `undefined` / `defined` | Support bidirectional procedure (downlink) if defined. Only applicable to application messages. Otherwise all messages will be uplink only. |
 | `ASYNCHRONOUS` | `undefined` / `defined` | Asynchronous mode if defined, blocking mode otherwise. |
 | `LOW_LEVEL_OPEN_CLOSE` | `undefined` / `defined` | Enable MCU and RF open/close functions if defined. |
-| `REGULATORY` | `undefined` / `defined` | Enable radio regulatory control (DC, FH or LBT check) if defined. For regulatory certification purposes |
+| `REGULATORY` | `undefined` / `defined` | Enable radio regulatory control (DC, FH or LBT check) if defined. See [state machine](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/state-machine) |
 | `LATENCY_COMPENSATION` | `undefined` / `defined` | Enable radio latency compensation to improve MCU timers accuracy. |
 | `SINGLE_FRAME` | `undefined` / `defined` | Send 1 frame per message (N=1) if defined. Otherwise number of frames per message is dynamically given when sending a message (N=1, 2 or 3). |
 | `UL_BIT_RATE_BPS` | `undefined` / `100` / `600` | If defined, give the only uplink bit rate supported (100bps or 600bps depending on the RC). Otherwise, value is dynamically given when sending a message. |
@@ -23,7 +23,7 @@ Below is the list of available flags.
 | `CRC_HW` | `undefined` / `defined` | If defined, enable hardware CRC through MCU API functions. Otherwise the embedded driver is used. |
 | `MESSAGE_COUNTER_ROLLOVER` | `undefined` / `128` / `256` / `512` / `1024` / `2048` / `4096` | If defined, give the only message counter rollover value supported. Otherwise, value is dynamically given when opening the library. |
 | `PARAMETERS_CHECK` | `undefined` / `defined` | Enable parameters check if defined. |
-| `CERTIFICATION` | `undefined` / `defined` | Enable Sigfox certification test features if defined. |
+| `CERTIFICATION` | `undefined` / `defined` | Enable certification test features if defined (required to use addons RFP and TA). |
 | `PUBLIC_KEY_CAPABLE` | `undefined` / `defined` | Enable public key switch feature if defined. |
 | `VERBOSE` | `undefined` / `defined` | Enable credentials (ID / PAC) API access and version control functions if defined. |
 | `ERROR_CODES` | `undefined` / `defined` | Use return codes if defined, otherwise all functions return void. |

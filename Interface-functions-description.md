@@ -33,14 +33,14 @@ This low level API defines the **MCU related functions** needed by the Sigfox en
 | `MCU_API_timer_stop()`<br>Stop a timer | `TIMER_REQUIRED` |
 | `MCU_API_timer_status()`<br>In blocking mode, get the current status of a timer. | `TIMER_REQUIRED` and not `ASYNCHRONOUS` |
 | `MCU_API_timer_wait_cplt()`<br>In blocking mode, waits for a timer completion. | `TIMER_REQUIRED` and not `ASYNCHRONOUS` |
-| `MCU_API_aes_128_cbc_encrypt()`<br>Perform AES-128 encryption to compute **UL_AUTH** or **DL_AUTH** fields. |  |
+| `MCU_API_aes_128_cbc_encrypt()`<br>Perform AES-128 encryption to compute **UL_AUTH** or **DL_AUTH** fields. | `AES_HW` |
 | `MCU_API_compute_crc16()`<br>If you want to use a custom or hardware CRC, this function will be called to perform a 16-bits CRC operation needed to compute the **UL_CRC** field. | `CRC_HW` |
 | `MCU_API_compute_crc8()`<br>If you want to use a custom or hardware CRC, this function will be called to perform a 8-bits CRC operation needed to compute the **DL_CRC** field. | `CRC_HW` and `BIDIRECTIONAL` |
 | `MCU_API_get_ep_id()`<br>Returns the Sigfox end-point ID. |  |
+| `MCU_API_get_ep_key()`<br>Returns the Sigfox end-point private key. | Not `AES_HW` |
 | `MCU_API_get_nvm()`<br>Read the library non-volatile data. |  |
 | `MCU_API_set_nvm()`<br>Write the library non-volatile data. |  |
 | `MCU_API_get_voltage_temperature()`<br>Perform idle voltage, TX voltage and temperature measurements. | `CONTROL_KEEP_ALIVE_MESSAGE` or `BIDIRECTIONAL` |
-| `MCU_API_print_dl_payload()`<br>This function is used during downlink test modes to print a received downlink payload. It is only called by the [RF & Protocol addon](https://github.com/sigfox-tech-radio/sigfox-ep-addon-rfp) | `CERTIFICATION` and `BIDIRECTIONAL` |
 | `MCU_API_get_initial_pac()`<br>Returns the Sigfox end-point PAC code. | `VERBOSE` |
 | `MCU_API_get_latency()`<br>When latency compensation feature is enabled, this function returns the MCU operations latency. | `TIMER_REQUIRED` and `LATENCY_COMPENSATION` and `BIDIRECTIONAL` |
 | `MCU_API_get_version()`<br>Returns the MCU driver version. | `VERBOSE` |

@@ -24,14 +24,14 @@ The more frames per message, the more diversity and thus the more chance of rece
 
 ### Implementation
 
-In the new open source library, you can either choose the `SINGLE_FRAME` option (fixed N=1 mode which also saves memory footprint) or dynamically select the number of frame when sending a message.
+In the new open source library, you can either choose the `SIGFOX_EP_SINGLE_FRAME` option (fixed N=1 mode which also saves memory footprint) or dynamically select the number of frame when sending a message.
 
 * **Fixed single frame**
 
 In `sigfox_ep_flags.h` file:
 
 ```c
-#define SINGLE_FRAME
+#define SIGFOX_EP_SINGLE_FRAME
 ```
 
 * **Dynamic number of frames**
@@ -39,7 +39,7 @@ In `sigfox_ep_flags.h` file:
 In `sigfox_ep_flags.h` file:
 
 ```c
-//#define SINGLE_FRAME
+//#define SIGFOX_EP_SINGLE_FRAME
 ```
 
 In your application:
@@ -91,7 +91,7 @@ In the new open source library, you can either choose a fixed bitrate or select 
 In `sigfox_ep_flags.h` file:
 
 ```c
-#define UL_BIT_RATE_BPS     100
+#define SIGFOX_EP_UL_BIT_RATE_BPS   100
 ```
 
 * **Dynamic bitrate**
@@ -99,7 +99,7 @@ In `sigfox_ep_flags.h` file:
 In `sigfox_ep_flags.h` file:
 
 ```c
-//#define UL_BIT_RATE_BPS
+//#define SIGFOX_EP_UL_BIT_RATE_BPS
 ```
 
 In your application:

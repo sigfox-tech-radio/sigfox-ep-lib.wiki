@@ -24,7 +24,7 @@ If you want to use the macro `SIGFOX_EP_API_check_status()` as shown below, you 
 
 ## Blocking mode
 
-In this section, the `ASYNCHRONOUS` is disabled, all functions will **block until their full completion**.
+In this section, the `SIGFOX_EP_ASYNCHRONOUS` flag is disabled, all functions will **block until their full completion**.
 
 ### Opening the library
 
@@ -77,7 +77,7 @@ application_message.t_conf_ms = 2000;
 
 ```c
 // Reset bidirectional flag.
-application_message.bidirectional_flag = SFX_FALSE;
+application_message.bidirectional_flag = SIGFOX_FALSE;
 
 // Send message.
 sigfox_ep_api_status = SIGFOX_EP_API_send_application_message(&application_message);
@@ -88,7 +88,7 @@ SIGFOX_EP_API_check_status(APP_ERROR_EP_LIBRARY);
 
 ```c
 // Set bidirectional flag.
-application_message.bidirectional_flag = SFX_TRUE;
+application_message.bidirectional_flag = SIGFOX_TRUE;
 
 // Send message.
 sigfox_ep_api_status = SIGFOX_EP_API_send_application_message(&application_message);
@@ -126,7 +126,7 @@ SIGFOX_EP_API_check_status(APP_ERROR_EP_LIBRARY);
 
 ## Asynchronous mode
 
-In this section, the `ASYNCHRONOUS` is enabled. All functions will **return directly** but you need to define at least the **process callback** (of type `SIGFOX_EP_API_process_cb_t`) which will be called by the core library when it has to be processed. Since this function can be called within an **interrupt context**, the best practice is to set a flag and process the library in the main routine, as shown below.
+In this section, the `SIGFOX_EP_ASYNCHRONOUS` flag is enabled. All functions will **return directly** but you need to define at least the **process callback** (of type `SIGFOX_EP_API_process_cb_t`) which will be called by the core library when it has to be processed. Since this function can be called within an **interrupt context**, the best practice is to set a flag and process the library in the main routine, as shown below.
 
 > [!TIP]
 > If you set the process callback to `NULL` when opening the library, it will operate in blocking mode.
@@ -135,17 +135,17 @@ Optional callbacks for the uplink, downlink and full message sequences completio
 
 ```c
 // Global variables.
-static volatile sfx_bool sigfox_process_flag = SFX_FALSE;
-static volatile sfx_bool sigfox_message_completion_flag = SFX_FALSE;
+static volatile sfx_bool sigfox_process_flag = SIGFOX_FALSE;
+static volatile sfx_bool sigfox_message_completion_flag = SIGFOX_FALSE;
 
 // Process callback.
 void SIGFOX_process_callback(void) {
-    sigfox_process_flag = SFX_TRUE;
+    sigfox_process_flag = SIGFOX_TRUE;
 }
 
 // Message completion callback.
 void SIGFOX_message_completion_callback(void) {
-    sigfox_message_completion_flag = SFX_TRUE;
+    sigfox_message_completion_flag = SIGFOX_TRUE;
 }
 
 // Main routine.
@@ -157,18 +157,18 @@ int main(void) {
     // Main loop.
     while (1) {
         // Check Sigfox process flag.
-        if (sigfox_process_flag == SFX_TRUE) {
+        if (sigfox_process_flag == SIGFOX_TRUE) {
             // Call process handler.
             sigfox_ep_api_status = SIGFOX_EP_API_process();
             // Clear flag.
-	    sigfox_process_flag = SFX_FALSE;
+	    sigfox_process_flag = SIGFOX_FALSE;
             // Check status.
             SIGFOX_EP_API_check_status(APP_ERROR_EP_LIBRARY);
         }
         // Check message completion.
-        if (sigfox_message_completion_flag == SFX_TRUE) {
+        if (sigfox_message_completion_flag == SIGFOX_TRUE) {
             // Clear flag.
-            sigfox_message_completion_flag = SFX_FALSE;
+            sigfox_message_completion_flag = SIGFOX_FALSE;
             // Read message status to check if message sequence was successful.
             message_status = SIGFOX_EP_API_get_message_status();
             if (message_status.field.dl_frame != 0) {
@@ -230,8 +230,8 @@ application_message.type = SIGFOX_APPLICATION_MESSAGE_TYPE_BYTE_ARRAY;
 application_message.ul_payload = (sfx_u8*) app_ul_payload;
 application_message.ul_payload_size_bytes = APP_UL_PAYLOAD_SIZE;
 application_message.t_conf_ms = 2000;
-application_message.uplink_cplt_cb = SFX_NULL;
-application_message.downlink_cplt_cb = SFX_NULL;
+application_message.uplink_cplt_cb = SIGFOX_NULL;
+application_message.downlink_cplt_cb = SIGFOX_NULL;
 application_message.message_cplt_cb = &SIGFOX_message_completion_callback;
 ```
 
@@ -239,7 +239,7 @@ application_message.message_cplt_cb = &SIGFOX_message_completion_callback;
 
 ```c
 // Reset bidirectional flag.
-application_message.bidirectional_flag = SFX_FALSE;
+application_message.bidirectional_flag = SIGFOX_FALSE;
 
 // Send message.
 sigfox_ep_api_status = SIGFOX_EP_API_send_application_message(&application_message);
@@ -250,7 +250,7 @@ SIGFOX_EP_API_check_status(APP_ERROR_EP_LIBRARY);
 
 ```c
 // Set bidirectional flag.
-application_message.bidirectional_flag = SFX_TRUE;
+application_message.bidirectional_flag = SIGFOX_TRUE;
 
 // Send message.
 sigfox_ep_api_status = SIGFOX_EP_API_send_application_message(&application_message);
@@ -270,7 +270,7 @@ control_message.common_parameters.number_of_frames = 3;
 control_message.common_parameters.t_ifu_ms = 500;
 control_message.common_parameters.ep_key_type = SIGFOX_EP_KEY_PRIVATE;
 control_message.type = SIGFOX_CONTROL_MESSAGE_TYPE_KEEP_ALIVE;
-control_message.uplink_cplt_cb = SFX_NULL;
+control_message.uplink_cplt_cb = SIGFOX_NULL;
 control_message.message_cplt_cb = &SIGFOX_message_completion_callback;
 
 // Send message.

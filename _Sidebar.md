@@ -23,3 +23,8 @@
 * [Basic examples](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/basic-examples)
   * [Blocking mode](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/basic-examples#blocking-mode)
   * [Asynchronous mode](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/basic-examples#asynchronous-mode)
+* [Oscillator drift guidelines](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines)
+  * [Introduction](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines#introduction)
+  * [Sigfox specification](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines#sigfox-specification)
+  * [Dynamic drift causes](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines#dynamic-drift-causes)
+  * [Design guidelines](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines#design-guidelines)

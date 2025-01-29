@@ -1,6 +1,6 @@
 ## User API
 
-The user API is the **applicative entry point** of the Sigfox End-Point library. It is defined in the `sigfox_ep_api.h` header file which provide the functions to configure the library and send messages over Sigfox network.
+The user API is the **applicative entry point** of the Sigfox End-Point library. It is defined in the `sigfox_ep_api.h` header file which provide the functions to configure the library and send messages over Sigfox network. For better readability, the compilation flags are written without the `SIGFOX_EP` prefix.
 
 | Function & brief description | Required flag(s) | Input state(s) | Output state(s) |
 |:---:|:---:|:---:|:---:|
@@ -22,7 +22,7 @@ The user API is the **applicative entry point** of the Sigfox End-Point library.
 
 ## MCU API
 
-This low level API defines the **MCU related functions** needed by the Sigfox end-point library. Templates are defined in the `mcu_api.h` header file.
+This low level API defines the **MCU related functions** needed by the Sigfox end-point library. Templates are defined in the `mcu_api.h` header file. For better readability, the compilation flags are written without the `SIGFOX_EP` prefix.
 
 | Function & brief description | Required flag(s) |
 |:---:|:---:|
@@ -53,7 +53,7 @@ This low level API defines the **MCU related functions** needed by the Sigfox en
 
 ## RF API
 
-This low level API defines the **radio related functions** needed by the Sigfox end-point library. Templates are defined in the `rf_api.h` header file.
+This low level API defines the **radio related functions** needed by the Sigfox end-point library. Templates are defined in the `rf_api.h` header file. For better readability, the compilation flags are written without the `SIGFOX_EP` prefix.
 
 | Function & brief description | Required flag(s) |
 |:---:|:---:|

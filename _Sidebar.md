@@ -28,3 +28,6 @@
   * [Sigfox specification](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines#sigfox-specification)
   * [Dynamic drift causes](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines#dynamic-drift-causes)
   * [Design guidelines](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/oscillator-drift-guidelines#design-guidelines)
+* [How to use Sigfox library in FCC bands](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/how-to-use-sigfox-library-in-fcc-bands)
+  * [Testing the 54 channels coverage (long message)](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/how-to-use-sigfox-library-in-fcc-bands#testing-the-54-channels-coverage-long-message
+  * [Using the device on the field (short message)](https://github.com/sigfox-tech-radio/sigfox-ep-lib/wiki/how-to-use-sigfox-library-in-fcc-bands#using-the-device-on-the-field-short-message

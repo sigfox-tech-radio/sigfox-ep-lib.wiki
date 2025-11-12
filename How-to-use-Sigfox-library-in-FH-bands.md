@@ -61,7 +61,7 @@ int main(void) {
 
 ## Using the device on the field (short message)
 
-As Sigfox maximum uplink payload is limited to 12 bytes, the device firmware does **not require any addon** and the **certification flag can be disabled**. Assuming that the **regulatory flag is enabled**, the [Sigfox EP library](https://github.com/sigfox-tech-radio/sigfox-ep-lib) will implement the **short message** feature in FCC zones.
+As Sigfox maximum uplink payload is limited to 12 bytes, the device firmware does **not require any addon** and the **certification flag can be disabled**. Assuming that the **regulatory flag is enabled**, the [Sigfox EP library](https://github.com/sigfox-tech-radio/sigfox-ep-lib) will implement the **short message** feature in FH zones.
 
 In the `sigfox_ep_flags.h` file:
 

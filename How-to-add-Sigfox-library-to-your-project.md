@@ -66,7 +66,8 @@ cd sigfox-ep-lib/
 mkdir build
 cd build/
 
-cmake -DSIGFOX_EP_RC1_ZONE=ON \
+cmake -DSIGFOX_EP_OSCILLATOR_ACCURACY_PPM=20 \
+      -DSIGFOX_EP_RC1_ZONE=ON \
       -DSIGFOX_EP_RC2_ZONE=ON \
       -DSIGFOX_EP_RC3_LBT_ZONE=ON \
       -DSIGFOX_EP_RC3_LDC_ZONE=ON \
@@ -117,7 +118,8 @@ cd sigfox-ep-lib/
 mkdir build
 cd build/
 
-cmake -DSIGFOX_EP_RC1_ZONE=ON \
+cmake -DSIGFOX_EP_OSCILLATOR_ACCURACY_PPM=20 \
+      -DSIGFOX_EP_RC1_ZONE=ON \
       -DSIGFOX_EP_RC2_ZONE=ON \
       -DSIGFOX_EP_RC3_LBT_ZONE=ON \
       -DSIGFOX_EP_RC3_LDC_ZONE=ON \
